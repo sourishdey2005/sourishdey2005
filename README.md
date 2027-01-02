@@ -6,7 +6,7 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=SOURISH%20DEY&fontSize=52&fontAlignY=35&animation=twinkling&fontColor=00FFF2&desc=Data%20Scientist%20%7C%20Quant%20Finance%20%7C%20Cloud%20Engineer&descAlignY=60&descSize=18&descColor=8be9fd"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=SOURISH%20DEY&fontSize=52&fontAlignY=35&animation=twinkling&fontColor=00FFF2&desc=Bioinformatics%20%7C%20Medical%20AI%20Imaging%20%7C%20Data%20Science&descAlignY=60&descSize=18&descColor=8be9fd"
     width="100%"
   />
 </p>
@@ -15,7 +15,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com/?font=Share+Tech+Mono&size=22&duration=3000&pause=1000&color=00FF9D&center=true&vCenter=true&width=900&lines=%3E+Building+AI+%2B+Finance+Systems;%3E+Quantitative+Finance+%7C+Data+Science;%3E+Cloud+%26+Scalable+Backend+Infrastructure;%3E+Exploring+AI+Security+%26+Quantum+Computing;%3E+Always+Learning+%7C+Always+Building"
+    src="https://readme-typing-svg.demolab.com/?font=Share+Tech+Mono&size=22&duration=3000&pause=1000&color=00FF9D&center=true&vCenter=true&width=900&lines=%3E+Medical+AI+for+Volumetric+Imaging;%3E+Bioinformatics+%26+Computational+Biology;%3E+Data+Science+%7C+Machine+Learning;%3E+Leakage-Free%2C+Calibrated+Clinical+AI;%3E+Quant+Finance+%7C+Cloud+Engineering"
     alt="Typing animation"
   />
 </p>
@@ -23,9 +23,15 @@
 <!-- ================= PROFILE BADGES ================= -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-AI%20%7C%20Finance%20%7C%20Cloud-00FFF2?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Building-Production%20Systems-00FF9D?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Focus-Medical%20AI%20%7C%20Bioinformatics%20%7C%20Data%20Science-00FFF2?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Research-Clinical%20ML%20%26%20Imaging-00FF9D?style=for-the-badge&labelColor=0d1117" />
   <img src="https://komarev.com/ghpvc/?username=sourishdey2005&label=PROFILE%20VIEWS&color=203a43&style=for-the-badge" />
+</p>
+
+<p align="center">
+  <a href="https://sourishdeyportfolio.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-sourishdeyportfolio.vercel.app-00FFF2?style=for-the-badge&logo=vercel&logoColor=black" />
+  </a>
 </p>
 
 <br>
@@ -81,24 +87,24 @@
 <table align="center">
   <tr>
     <td align="center" width="25%">
-      <h3>🧠</h3>
+      <h3>🩻</h3>
       <b>Currently</b><br>
-      Deep in AI & Data
+      Medical AI Imaging
     </td>
     <td align="center" width="25%">
-      <h3>📈</h3>
+      <h3>🧬</h3>
       <b>Focus</b><br>
-      Quant Finance
+      Bioinformatics
     </td>
     <td align="center" width="25%">
-      <h3>☁️</h3>
+      <h3>📊</h3>
       <b>Building</b><br>
-      Cloud Systems
+      Data Science Pipelines
     </td>
     <td align="center" width="25%">
       <h3>⚡</h3>
       <b>Exploring</b><br>
-      AI Security & Quantum
+      Uncertainty & AI Security
     </td>
   </tr>
 </table>
@@ -121,53 +127,164 @@ src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExeG9zYWExemdwY2kxYjVzMDZvN
 alt="AI Research Animation"
 />
 
-👋 Hi, I'm **Sourish Dey**.
+👋 Hi, I'm **Sourish Dey**, a Computer Science and Data Science researcher working at the intersection of **Medical AI imaging**, **bioinformatics**, and **data science**.
 
-I'm passionate about building systems at the intersection of:
+My research builds deep learning systems for **volumetric medical imaging** (CT, MRI, and histopathology-adjacent workflows) and **biological sequence analysis**, with an emphasis on:
 
-* 🤖 **Artificial Intelligence & Machine Learning**
-* 📊 **Data Science & Statistical Modeling**
-* 📈 **Quantitative Finance**
-* ☁️ **Cloud Engineering & DevOps**
-* 🗄️ **Data Engineering & Scalable Pipelines**
-* 🔐 **AI & Cybersecurity**
-* ⚛️ **Quantum Computing**
-* 🧠 **Algorithmic Trading & Financial Intelligence**
+* 🩻 **Leakage-free evaluation** — patient-level splits, not slice-level splits, so reported accuracy is clinically honest
+* ⚛️ **Physics- and domain-informed modeling** — Pseudo-HU encodings, radiomic priors, vascular and frequency-aware features
+* 📐 **Calibrated uncertainty** — conformal prediction and evidential deep learning for coverage guarantees
+* 🧬 **Bioinformatics & sequence modeling** — CNN-BiLSTM gene prediction and reproducible computational biology pipelines
 
-I enjoy taking complex problems, breaking them into measurable components, and turning them into **production-ready systems**.
+Beyond research, I work across **data science, quantitative finance, and cloud engineering**, because I believe a model is only useful once it runs reliably in production.
 
 My goal is not simply to build models that work in notebooks — it's to build systems that are **scalable, reproducible, explainable, secure, and useful in the real world**.
 
 <br clear="right"/>
 
-<!-- ================= CURRENTLY WORKING ON ================= -->
+<!-- ================= FEATURED: MEDICAL AI IMAGING ================= -->
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0f2027,50:203a43,100:2c5364&text=CURRENTLY%20WORKING%20ON&fontColor=00FFF2&fontSize=22&fontAlignY=65"
+    src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0f2027,50:203a43,100:2c5364&text=MEDICAL%20AI%20IMAGING&fontColor=00FFF2&fontSize=22&fontAlignY=65"
     width="100%"
   />
 </p>
 
-```text
-AI / ML Systems                  █████████░ 90%
-Quantitative Finance             ████████░░ 80%
-Cloud & Data Engineering         ████████░░ 80%
-AI Security                      ███████░░░ 70%
-Quantum Computing                ██████░░░░ 60%
-Algorithmic Trading              ██████░░░░ 60%
+Research-grade deep learning for medical imaging, built around **leakage-free evaluation**, **physics-informed design**, and **clinically meaningful validation**.
+
+### 🧪 PRISM-Net — Leakage-Free Renal CT Phenotyping
+[**Repository →**](https://github.com/sourishdey2005/CT-KIDNEY-PRISM-Net)
+
+**Physics-Informed Radiomic-Neural Cross-Attention Network**: a *leakage-audited, uncertainty-calibrated* framework for multi-class renal pathology triage (`Normal`, `Cyst`, `Tumor`, `Stone`) on abdominal CT slices.
+
+* **Leakage-free evaluation:** pseudo-patient clustering with `StratifiedGroupKFold` across 427 reconstructed patient studies, removing the slice-level leakage that inflates accuracy
+* **Physics stem:** 3-channel Pseudo-Hounsfield Unit (Pseudo-HU) input encoding
+* **Dual-stream backbone:** ConvNeXt-V2-Tiny + Swin-Tiny
+* **Radiomic-Neural Cross-Attention (RNCA):** 12 differentiable 56×56 spatial radiomic descriptors computed end-to-end and fused with multi-scale tokens
+* **Uncertainty:** finite-sample clinical coverage guarantees via **Split Conformal Prediction**
+
+```mermaid
+flowchart LR
+    A[Abdominal CT slices] --> B[Pseudo-HU physics stem]
+    B --> C[ConvNeXt-V2-Tiny]
+    B --> D[Swin-Tiny]
+    A --> E[12 differentiable radiomic descriptors]
+    C --> F[Radiomic-Neural Cross-Attention]
+    D --> F
+    E --> F
+    F --> G[Normal / Cyst / Tumor / Stone]
+    G --> H[Split Conformal Prediction sets]
 ```
 
-<div align="center">
+**Stack:** `Python` · `PyTorch` · `ConvNeXt-V2` · `Swin Transformer` · `Radiomics` · `Conformal Prediction` · `scikit-learn`
 
-|    🔥 Focus   |          🎯 Goal         |         🚀 Direction         |
-| :-----------: | :----------------------: | :--------------------------: |
-|    AI + ML    | Production-ready systems |  Intelligent infrastructure  |
-| Quant Finance |  Robust financial models | Algorithmic decision systems |
-|     Cloud     |  Scalable architectures  |  Enterprise-grade platforms  |
-|    Security   |     Safer AI systems     |   Trustworthy intelligence   |
+---
 
-</div>
+### 🫀 VHT-EvMamba — 3D Hepatic Tumor Segmentation
+[**Repository →**](https://github.com/sourishdey2005/VHT-EvMamba)
+
+**Vascular-Conditioned Hessian-Guided Tri-Axial Evidential State-Space Network** for volumetric hepatic tumor segmentation.
+
+* Vascular conditioning and Hessian-guided features to encode tubular anatomy
+* Tri-axial state-space modeling for long-range 3D context at manageable cost
+* Evidential head for voxel-wise uncertainty estimation
+
+**Stack:** `Python` · `PyTorch` · `Mamba / State-Space Models` · `3D CNNs` · `Evidential Deep Learning`
+
+---
+
+### 🦵 ACLFormer-X — ACL Injury Classification from Knee MRI
+[**Repository →**](https://github.com/sourishdey2005/ACLFormer-X)
+
+**2.5D ROI-Guided Transformer Ensemble** for automated binary classification of ACL injuries from volumetric knee MRI.
+
+* ROI-guided 2.5D slice sampling around the ligament
+* Transformer ensemble for robust slice-level to study-level decisions
+
+**Stack:** `Python` · `PyTorch` · `Vision Transformers` · `Ensembling` · `Medical Imaging (MRI)`
+
+---
+
+### 🧲 Rep-FAGAN — Cross-Modality Brain MRI Synthesis
+[**Repository →**](https://github.com/sourishdey2005/Rep-FAGAN)
+
+**Structural Re-Parameterizable Frequency-Aware GAN** for real-time, CPU-deployable cross-modality 2.5D brain MRI synthesis.
+
+* Re-parameterization: heavy training-time architecture collapses into a lightweight inference graph
+* Frequency-aware losses to preserve high-frequency anatomical detail
+* Designed for deployment on CPU-only clinical hardware
+
+**Stack:** `Python` · `PyTorch` · `GANs` · `Structural Re-parameterization` · `Frequency-domain losses`
+
+---
+
+### 👄 CAMS-Net — Early Oral Malignancy Triage
+[**Repository →**](https://github.com/sourishdey2005/CAMS-Net-A-Contrast-Aware-Multi-Scale-Network)
+
+**Contrast-Aware Multi-Scale Network** with morphology-guided training for early oral malignancy triage in low-resource settings.
+
+* Contrast-aware multi-scale feature extraction for subtle lesion boundaries
+* Morphology-guided training objective focused on clinically relevant structure
+
+**Stack:** `Python` · `PyTorch` · `CNNs` · `Multi-scale Architectures` · `Medical Image Analysis`
+
+---
+
+### 🧠 PASG-GAN — Motor Imagery EEG Synthesis
+[**Repository →**](https://github.com/sourishdey2005/Phase-Aware-Spatial-Geodesic-Generative-Adversarial-Network-PASG-GAN)
+
+**Phase-Aware Spatial-Geodesic Generative Adversarial Network** for topology-preserving, low-artifact synthesis of motor imagery EEG.
+
+* Phase-aware conditioning and geodesic spatial constraints to reduce artifacts
+* Augmentation for brain–computer interface (BCI) pipelines with limited labeled data
+
+**Stack:** `Python` · `PyTorch` · `GANs` · `EEG / Signal Processing`
+
+---
+
+<!-- ================= FEATURED: BIOINFORMATICS & DATA SCIENCE ================= -->
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0f2027,50:203a43,100:2c5364&text=BIOINFORMATICS%20%26%20DATA%20SCIENCE&fontColor=00FFF2&fontSize=22&fontAlignY=65"
+    width="100%"
+  />
+</p>
+
+Computational biology and data science work focused on reproducible sequence analysis and predictive modeling.
+
+### 🧬 Gene Prediction Model
+**Deep sequence model** for gene structure prediction from biological sequences.
+
+* CNN-BiLSTM architecture: convolutional motif detection followed by bidirectional long-range context
+* Biological sequence modeling with high-performance prediction
+* Reproducible training and evaluation workflow
+
+**Stack:** `Python` · `TensorFlow / PyTorch` · `CNN-BiLSTM` · `Biopython` · `NumPy` · `Pandas`
+
+---
+
+### 📊 Uber Data Analytics Platform
+* 148K+ records processed through an end-to-end pipeline: cleaning, feature engineering, and visualization
+* Interactive analysis of demand patterns and trip behavior
+
+**Stack:** `Python` · `Pandas` · `SQL` · `Plotly` · `Power BI`
+
+---
+
+### 🔬 Bioinformatics & Data Science Toolkit in Use
+```mermaid
+flowchart LR
+    R[Raw data] --> Q[Cleaning & QC]
+    Q --> F[Feature engineering]
+    F --> M[Model training]
+    M --> V[Validation: group-aware splits]
+    V --> U[Uncertainty & interpretation]
+    U --> D[Dashboard / report]
+```
+
+---
 
 <!-- ================= TECH STACK ================= -->
 
@@ -186,7 +303,7 @@ Algorithmic Trading              ██████░░░░ 60%
 
 ---
 
-## 🤖 AI / Machine Learning
+## 🤖 Deep Learning & Frameworks
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&perline=4" />
@@ -201,6 +318,79 @@ Algorithmic Trading              ██████░░░░ 60%
   <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=black" />
   <img src="https://img.shields.io/badge/Statsmodels-003B57?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Prophet-2C3E50?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ConvNeXt--V2-Backbones-6C3483?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Swin%20Transformer-FF6F61?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Mamba%20%2F%20SSM-1F8B4C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GANs-E67E22?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Evidential%20DL-8E44AD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Conformal%20Prediction-2E86C1?style=for-the-badge" />
+</p>
+
+---
+
+## 🩻 Medical Imaging & Clinical ML Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MONAI-2A5CAA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/nnU--Net-4A235A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TorchIO-1B4F72?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SimpleITK-4B8BBE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Nibabel-3776AB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PyRadiomics-00838F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--image-F7931E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Albumentations-2C3E50?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/timm-FF6F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DICOM%20%2F%20NIfTI-0A66C2?style=for-the-badge" />
+</p>
+
+---
+
+## 🧬 Bioinformatics Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Biopython-3776AB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Scanpy-1E8449?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/pysam-2E86C1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Samtools-5D6D7E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Bioconductor-2874A6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Nextflow-23BF84?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Snakemake-3E7B4D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BLAST-004A8F?style=for-the-badge" />
+</p>
+
+---
+
+## 🤖 AI & LLM Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-00838F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Prompt%20Injection%20Defense-C0392B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge" />
+</p>
+
+---
+
+## 🛠️ MLOps, Deployment & Experimentation
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black" />
+  <img src="https://img.shields.io/badge/Optuna-1E88E5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hydra-89B8CD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
 ---
@@ -291,6 +481,7 @@ Algorithmic Trading              ██████░░░░ 60%
   <img src="https://img.shields.io/badge/Optimization-009688?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Linear%20Algebra-9C27B0?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Data%20Structures-795548?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Differential%20Geometry-1A5276?style=for-the-badge" />
 </p>
 
 <!-- ================= PROJECT SHOWCASE ================= -->
@@ -304,160 +495,94 @@ Algorithmic Trading              ██████░░░░ 60%
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
 
-### 📊 Quant Finance
+### 🧪 PRISM-Net
+Leakage-free renal CT phenotyping with radiomic-neural cross-attention and conformal prediction.
 
-* 📈 **Black-Litterman Portfolio Studio**
+[Repository →](https://github.com/sourishdey2005/CT-KIDNEY-PRISM-Net)
 
-  * Advanced portfolio optimization
-  * Risk-aware asset allocation
-  * Quantitative portfolio analysis
+</td>
+    <td width="33%" valign="top">
 
-* 💹 **Avellaneda-Stoikov Engine**
+### 🫀 VHT-EvMamba
+3D hepatic tumor segmentation with vascular conditioning and evidential uncertainty.
 
-  * Market-making model
-  * Inventory-aware pricing
-  * Live analytics
+[Repository →](https://github.com/sourishdey2005/VHT-EvMamba)
 
-* 📉 **Monte Carlo Risk Dashboard**
+</td>
+    <td width="33%" valign="top">
 
-  * VaR analysis
-  * CVaR simulations
-  * Probabilistic risk modeling
+### 🦵 ACLFormer-X
+2.5D ROI-guided transformer ensemble for ACL injury classification from knee MRI.
 
-    </td>
+[Repository →](https://github.com/sourishdey2005/ACLFormer-X)
 
-    <td width="50%" valign="top">
-
-### 🤖 AI / ML Systems
-
-* 🧠 **Market Regime Detector**
-
-  * HMM-based market classification
-  * Time-series modeling
-  * Regime-aware analysis
-
-* 🔍 **Prompt Security Analyzer**
-
-  * LLM attack detection
-  * Prompt-security analysis
-  * AI safety exploration
-
-* 🧬 **Gene Prediction Model**
-
-  * CNN-BiLSTM architecture
-  * Biological sequence modeling
-  * High-performance prediction
-
-    </td>
-
+</td>
   </tr>
-
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
 
-### ☁️ Cloud & Data Engineering
+### 🧲 Rep-FAGAN
+Re-parameterizable frequency-aware GAN for CPU-deployable brain MRI synthesis.
 
-* 🛠️ **Enterprise Data Pipelines**
+[Repository →](https://github.com/sourishdey2005/Rep-FAGAN)
 
-  * ETL automation
-  * Scalable data workflows
-  * Cloud-oriented architecture
+</td>
+    <td width="33%" valign="top">
 
-* 📊 **Uber Data Analytics Platform**
+### 👄 CAMS-Net
+Contrast-aware multi-scale network for early oral malignancy triage in low-resource settings.
 
-  * 148K+ records
-  * Data processing
-  * Visualization & analytics
+[Repository →](https://github.com/sourishdey2005/CAMS-Net-A-Contrast-Aware-Multi-Scale-Network)
 
-* ⚙️ **Adaptive GPU Scheduler**
+</td>
+    <td width="33%" valign="top">
 
-  * Resource optimization
-  * GPU workload management
-  * Intelligent scheduling
+### 🧠 PASG-GAN
+Phase-aware geodesic GAN for topology-preserving motor imagery EEG synthesis.
 
-    </td>
+[Repository →](https://github.com/sourishdey2005/Phase-Aware-Spatial-Geodesic-Generative-Adversarial-Network-PASG-GAN)
 
-    <td width="50%" valign="top">
-
-### 🔐 Research & Emerging Tech
-
-* 🔐 **AI Security**
-
-  * Prompt injection research
-  * Secure AI architectures
-  * LLM threat analysis
-
-* ⚛️ **Quantum Computing**
-
-  * Quantum algorithms
-  * Quantum machine learning exploration
-  * Emerging computational paradigms
-
-* 🌐 **IoT Security**
-
-  * Secure connected systems
-  * Edge computing
-  * Infrastructure security
-
-    </td>
-
+</td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
 
+### 🧬 Gene Prediction Model
+CNN-BiLSTM model for biological sequence and gene structure prediction.
+
+</td>
+    <td width="33%" valign="top">
+
+### 📈 Black-Litterman Portfolio Studio
+Risk-aware portfolio optimization and asset allocation with quantitative analysis.
+
+</td>
+    <td width="33%" valign="top">
+
+### 💹 Avellaneda-Stoikov Engine
+Market-making model with inventory-aware pricing and live analytics.
+
+</td>
+  </tr>
 </table>
 
-<!-- ================= RESEARCH / FOCUS ================= -->
+<details>
+<summary><b>More projects (Data Science, AI & Cloud)</b></summary>
 
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0f2027,50:203a43,100:2c5364&text=RESEARCH%20%26%20FOCUS&fontColor=00FFF2&fontSize=22&fontAlignY=65"
-    width="100%"
-  />
-</p>
+* 📉 **Monte Carlo Risk Dashboard**: VaR and CVaR simulations with probabilistic risk modeling
+* 🧠 **Market Regime Detector**: HMM-based market classification and regime-aware time-series analysis
+* 🔍 **Prompt Security Analyzer**: LLM attack detection and prompt-security analysis
+* 🛠️ **Enterprise Data Pipelines**: ETL automation and cloud-oriented scalable data workflows
+* 📊 **Uber Data Analytics Platform**: 148K+ records, processing, visualization and analytics
+* ⚙️ **Adaptive GPU Scheduler**: resource optimization and intelligent GPU workload scheduling
+* 🔐 **AI Security**: prompt injection research, secure AI architectures, LLM threat analysis
+* 🌐 **IoT Security**: secure connected systems, edge computing, infrastructure security
 
-<div align="center">
+</details>
 
-> **Building intelligent systems that are not only powerful, but scalable, secure, measurable, and explainable.**
-
-</div>
-
-### Current Research Interests
-
-* 🤖 Artificial Intelligence & Machine Learning
-* 🔐 AI Security & LLM Safety
-* 📈 Quantitative Finance
-* 📊 Time-Series Forecasting
-* ⚛️ Quantum Computing
-* 🌐 IoT Security
-* ☁️ Cloud Infrastructure
-* ⚙️ MLOps & Data Engineering
-* 💹 Algorithmic Trading
-* 🧠 Statistical Learning
-
-<!-- ================= ELITE METRICS ================= -->
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0f2027,50:203a43,100:2c5364&text=ELITE%20METRICS&fontColor=00FFF2&fontSize=22&fontAlignY=65"
-    width="100%"
-  />
-</p>
-
-<div align="center">
-
-|       Metric      |                 Highlight                |
-| :---------------: | :--------------------------------------: |
-|    🧠 Projects    |         **20+ Advanced Projects**        |
-|    📄 Research    |      **AI, Quantum & IoT Security**      |
-|   🧪 Innovation   |        **Multiple Patents Filed**        |
-|   ☁️ Engineering  |       **Cloud + Data + AI Systems**      |
-| 📊 Specialization |     **Data Science + Quant Finance**     |
-|    🚀 Direction   | **Production-Ready Intelligent Systems** |
-
-</div>
-
-<!-- ================= GITHUB ANALYTICS ================= -->
+<!-- ================= GITHUB ANALYTICS & CHARTS ================= -->
 
 <p align="center">
   <img
@@ -487,9 +612,18 @@ Algorithmic Trading              ██████░░░░ 60%
   />
 </p>
 
-
-
-<!-- ================= CONTRIBUTION GRAPH ================= -->
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=sourishdey2005&theme=tokyonight&hide_border=true"
+    width="46%"
+    alt="GitHub Streak"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sourishdey2005&layout=compact&theme=tokyonight&hide_border=true"
+    width="46%"
+    alt="Top Languages"
+  />
+</p>
 
 <p align="center">
   <img
@@ -499,8 +633,6 @@ Algorithmic Trading              ██████░░░░ 60%
   />
 </p>
 
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-
 <p align="center">
   <img
     src="https://github.com/sourishdey2005/sourishdey2005/blob/output/github-contribution-grid-snake.svg"
@@ -508,6 +640,53 @@ Algorithmic Trading              ██████░░░░ 60%
     width="100%"
   />
 </p>
+
+<!-- ================= RESEARCH / FOCUS ================= -->
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0f2027,50:203a43,100:2c5364&text=RESEARCH%20%26%20FOCUS&fontColor=00FFF2&fontSize=22&fontAlignY=65"
+    width="100%"
+  />
+</p>
+
+<div align="center">
+
+> **Building intelligent systems that are not only powerful, but scalable, secure, measurable, and explainable.**
+
+</div>
+
+### Current Research Interests
+
+* 🩻 Medical AI for volumetric imaging (CT, MRI, segmentation and classification)
+* 🧬 Bioinformatics and biological sequence modeling
+* 📐 Uncertainty quantification and conformal / evidential learning
+* 📊 Data science and statistical learning
+* 🔐 AI Security & LLM Safety
+* 📈 Quantitative finance and time-series forecasting
+* ☁️ Cloud infrastructure and MLOps
+
+<!-- ================= ELITE METRICS ================= -->
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:0f2027,50:203a43,100:2c5364&text=ELITE%20METRICS&fontColor=00FFF2&fontSize=22&fontAlignY=65"
+    width="100%"
+  />
+</p>
+
+<div align="center">
+
+|       Metric      |                 Highlight                |
+| :---------------: | :--------------------------------------: |
+|    🧠 Projects    |         **20+ Advanced Projects**        |
+|    📄 Research    |      **Medical AI, Bioinformatics & Security**      |
+|   🧪 Innovation   |        **Multiple Patents Filed**        |
+|   ☁️ Engineering  |       **Cloud + Data + AI Systems**      |
+| 📊 Specialization |     **Data Science + Medical AI**     |
+|    🚀 Direction   | **Production-Ready Intelligent Systems** |
+
+</div>
 
 <!-- ================= MY MOTTO ================= -->
 
@@ -537,7 +716,7 @@ Algorithmic Trading              ██████░░░░ 60%
   />
 </p>
 
-I care about technology that creates **real-world impact**.
+I care about technology that creates **real-world impact** in medicine and science.
 
 That means building systems that are:
 
@@ -547,12 +726,10 @@ That means building systems that are:
 * 🧠 **Intelligent**
 * 📊 **Data-driven**
 * 🧪 **Experimentally validated**
-* ☁️ **Production-ready**
+* 🩺 **Clinically honest** (leakage-free, calibrated)
 * 🌍 **Useful beyond the notebook**
 
-I'm particularly interested in the intersection of **AI, finance, infrastructure, and security** — where theoretical ideas have to survive real constraints.
-
-<!-- ================= CONNECT ================= -->
+<!-- ================= CONNECT WITH ME ================= -->
 
 <p align="center">
   <img
@@ -580,7 +757,8 @@ I'm particularly interested in the intersection of **AI, finance, infrastructure
 <p align="center">
 
 🌐 <b>Portfolio:</b> <a href="https://sourishdeyportfolio.vercel.app">
-sourishdeyportfolio.vercel.app </a>
+Sourish Dey — Computer Science, Data Science, AI & Research
+</a>
 
 <br>
 
@@ -590,7 +768,7 @@ linktr.ee/Sourishdey </a>
 <br>
 
 📧 <b>Email:</b> <a href="mailto:sourish713321@gmail.com">
-[sourish713321@gmail.com](mailto:sourish713321@gmail.com) </a>
+sourish713321@gmail.com </a>
 
 </p>
 
@@ -621,17 +799,15 @@ linktr.ee/Sourishdey </a>
 
 <div align="center">
 
-### 🚀 Building AI + Finance + Cloud systems that are scalable, intelligent, and production-ready.
+### 🚀 Medical AI, Bioinformatics & Data Science — built to be scalable, intelligent, and production-ready.
 
 **Still learning. Still building. Still curious. — one commit at a time.**
 
 </div>
 
-
-
 <!--
 =========================================================
 SOURISH DEY
-Data Science | Quant Finance | AI | Cloud Engineering
+Medical AI Imaging | Bioinformatics | Data Science
 =========================================================
 -->
